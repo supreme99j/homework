@@ -1,0 +1,24 @@
+
+.main-table {
+    font-family: sans-serif;
+    border-collapse: collapse;
+}
+
+caption, tr, th, td {
+    border: 1px solid #000;
+    padding: 1px 6px;
+}
+
+caption {
+    border-bottom: none;
+}
+
+thead {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.weekend {
+    color: red;
+}
+
