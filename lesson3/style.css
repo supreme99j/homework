@@ -1,16 +1,24 @@
 
-.main-table {
+table {
     font-family: sans-serif;
     border-collapse: collapse;
+    border-spacing: 0;
+    margin: 20px;
 }
 
 caption, tr, th, td {
     border: 1px solid #000;
-    padding: 1px 6px;
+    padding: 2px 5px;
 }
 
 caption {
     border-bottom: none;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+th {
+    text-transform: uppercase;
 }
 
 thead {
