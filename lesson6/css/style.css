@@ -24,12 +24,13 @@ a {
 }
 
 .header__container {
-  height: 80px;
   display: flex;
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
   border-bottom: 1px solid gray;
+  padding-top: 20px;
+  padding-bottom: 20px;
 }
 
 .header__logo {
