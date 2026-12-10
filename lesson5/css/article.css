@@ -71,17 +71,21 @@
    position: relative;
  }
 
- .article-decor {
+ .article-decor-wrapper::before {
+   content: "";
    position: absolute;
    z-index: -1;
+   background: url("./../images/decor-icon.svg") no-repeat;
+   width: 528px;
+   height: 48px;
  }
 
- .article-decor-1 {
+ .article-decor-wrapper-1::before {
    left: -350px;
    top: 100px;
  }
 
- .article-decor-2 {
+ .article-decor-wrapper-2::before {
    right: -350px;
    bottom: 100px;
  }
@@ -93,11 +97,24 @@
 
  .article-list {
    margin-top: 0;
-   padding-left: 14px;
+   padding-left: 0;
+   list-style: none;
  }
 
  .article-item {
+   display: flex;
+   align-items: center;
+   gap: 8px;
    margin-bottom: 12px;
+ }
+
+ .article-item::before {
+   content: "";
+   flex-shrink: 0;
+   width: 8px;
+   height: 8px;
+   border-radius: 50%;
+   background-color: #3596ED;
  }
 
  .article-play-button {
