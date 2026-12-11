@@ -35,7 +35,7 @@ body {
 }
 
 .textarea {
-    min-height: 150px;
+    max-height: 150px;
     min-height: 30px;
     resize: vertical;
 }
@@ -47,15 +47,38 @@ body {
     width: 100%;
     padding: 5px 12px;
     margin-bottom: 20px;
+    outline: none;
 }
 
 .input:disabled,
 .textarea:disabled {
-    opacity: 0.7;
+    opacity: 0.5;
+}
+
+.label-checkbox {
+    padding-left: 22px;
 }
 
 .checkbox {
+    position: absolute;
+    appearance: none;
+    outline: none;
+}
+
+.checkbox::after {
+    content: "";
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    margin-left: -22px;
+    border: 1px solid #333;
+    border-radius: 4px;
     cursor: pointer;
+
+}
+
+.checkbox:checked::after {
+    background: url("./../images/check-icon.svg") no-repeat center, #9d0ab0;
 }
 
 .checkbox-text {
@@ -87,7 +110,8 @@ body {
 
 .input:focus-visible,
 .button:focus-visible,
-.textarea:focus-visible {
+.textarea:focus-visible,
+.checkbox:focus-visible::after {
     outline: 2px solid #9d0ab0;
     outline-offset: 1px;
 }
