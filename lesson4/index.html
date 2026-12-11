@@ -9,36 +9,38 @@
 </head>
 
 <body>
-    <form action="">
-        <fieldset>
-            <h2>Ваши личные данные</h2>
-            <label>
-                Ваше имя
-                <input class="form-element" type="text" required placeholder="Имя" name="name">
-            </label>
-            <label>
-                Ваш возраст
-                <input class="form-element" type="number" required placeholder="Возраст" name="age">
-            </label>
-            <label for="">
-                Ваш номер телефона
-                <input class="form-element" type="tel" required placeholder="Номер телефона" name="phone">
-            </label>
-            <label for="">
-                Ваша почта
-                <input class="form-element" type="email" required placeholder="Почта" name="email">
-            </label>
-            <label for="">
-                Сообщение
-                <textarea class="form-element" required placeholder="Ваше сообщение" name="message"></textarea>
-            </label>
-            <label class="checkbox-label">
-                <input type="checkbox" required>
-                Я принимаю правила
-            </label>
-            <button>Отправить</button>
+    <form class="form">
+        <fieldset class="form-group">
+            <legend class="form-group-title">Ваши личные данные</legend>
+
+            <label for="name">Ваше имя</label>
+            <input id="name" class="input" type="text" placeholder="Имя" name="name" required />
+
+            <label for="age">Ваш возраст</label>
+            <input id="age" class="input" type="number" placeholder="Возраст" name="age" required />
+
+            <label for="phone">Ваш номер телефона</label>
+            <input id="phone" class="input" type="tel" placeholder="Номер телефона" name="phone" required />
+
+
+            <label for="email">Ваша почта</label>
+            <input id="email" class="input" type="email" placeholder="Почта" name="email" required />
 
         </fieldset>
+
+        <fieldset class="form-group">
+
+            <label for="message">Сообщение</label>
+            <textarea id="message" class="textarea" placeholder="Ваше сообщение" name="message" required></textarea>
+
+            <label class="label">
+                <input type="checkbox" required />
+                <span class="checkbox-text">Я принимаю правила</span>
+            </label>
+        </fieldset>
+        <button class="button">Отправить</button>
+
+
     </form>
 </body>
 

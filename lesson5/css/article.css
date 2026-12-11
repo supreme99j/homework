@@ -48,11 +48,14 @@
 
  .article-text {
    margin-bottom: 20px;
-   font-family: Ubuntu;
    font-weight: 400;
    font-size: 16px;
    line-height: 130%;
    color: #535755;
+ }
+
+ .article-text:last-child {
+   margin-bottom: 0;
  }
 
  .article-text--narrow {
@@ -105,6 +108,9 @@
    display: flex;
    align-items: center;
    gap: 8px;
+ }
+
+ .article-item:not(:last-child) {
    margin-bottom: 12px;
  }
 
