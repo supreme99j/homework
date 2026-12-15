@@ -18,13 +18,14 @@
 
     <header class="header">
         <div class="container">
-            <div class="header-inner">
-                <a href="/">
-                    <img src="./images/logo-icon.svg" width="84" height="45" alt="Логотип Fit Studio">
+            <div class="header__inner">
+                <a class="header__logo" href="/">
+                    <img class="header__logo-img" src="./images/logo-icon.svg" width="84" height="45"
+                        alt="Логотип Fit Studio">
                 </a>
-                <div class="phone text-sub">
-                    <p>Первое посещение бесплатно</p>
-                    <a href="tel:+79282822882">+7 (928) 282-28-82</a>
+                <div class="header__phone text-sub">
+                    <p class="header__phone-text">Первое посещение бесплатно</p>
+                    <a class="header__phone-link" href="tel:+79282822882">+7 (928) 282-28-82</a>
                 </div>
             </div>
         </div>
@@ -33,18 +34,18 @@
 
     <article class="article">
 
-        <section>
+        <section class="main-description">
             <div class="container article-mb-1">
-                <h1 class="title-large">Открытие нового филиала в центре города!</h1>
-                <p class="article-text">Фитнес клуб «Fit.Studio» рад сообщить об открытии нового филиала в центре
+                <h1 class="main-description__title title-large">Открытие нового филиала в центре города!</h1>
+                <p class="main-description__text article-text">Фитнес клуб «Fit.Studio» рад сообщить об открытии нового филиала в центре
                     города.
-                    Новый клуб расположен в <a href="https://www.google.com/maps/@41.900196,12.488256,14z">удобном
+                    Новый клуб расположен в <a class="main-description__geo-link" href="https://www.google.com/maps/@41.900196,12.488256,14z">удобном
                         месте</a>, рядом с остановками общественного транспорта, что делает его доступным для всех
                     жителей
                     города. Новое просторное помещение оборудовано современными тренажёрами, зонами для групповых
                     занятий и
                     отдыха, а также сауной и бассейном.</p>
-                <p class="article-text article-mb-1">Кроме того, в "FitLife" работают опытные тренеры, которые помогут
+                <p class="main-description__text article-text article-mb-1">Кроме того, в "FitLife" работают опытные тренеры, которые помогут
                     составить индивидуальную программу тренировок и диеты для достижения желаемых результатов. Клиенты
                     могут
                     также воспользоваться услугами персональных тренировок и консультаций по здоровому образу жизни.
@@ -52,40 +53,40 @@
             </div>
             <div class="article-decor-wrapper article-decor-wrapper-1 article-mb-1 decor">
                 <div class="container">
-                    <img class="article-img" src="./images/gym-img.jpg" width="1220" height="512"
+                    <img class="main-description__img" src="./images/gym-img.jpg" width="1220" height="512"
                         alt="Тренажерные снаряды" />
                 </div>
             </div>
         </section>
 
-        <section class="article-mb-1">
+        <section class="secondary-description article-mb-1">
             <div class="container">
-                <h2 class="title-large article-title-medium">Групповые занятия</h2>
-                <p class="article-text article-text--narrow">В новом филиале «Fit.Studio» будут проводиться различные
+                <h2 class="secondary-description__title title-large article-title-medium">Групповые занятия</h2>
+                <p class="secondary-description__text article-text article-text--narrow">В новом филиале «Fit.Studio» будут проводиться различные
                     групповые занятия. Каждый клиент сможет подобрать подходящий ему вид занятий и найти комфортную
                     среду
                     для тренировок.</p>
-                <ul class="article-list article-text">
-                    <li class="article-item">Йога</li>
-                    <li class="article-item">Пилатес</li>
-                    <li class="article-item">Аэробика</li>
-                    <li class="article-item">Танцы</li>
-                    <li class="article-item">Силовые тренировки</li>
+                <ul class="secondary-description__list article-text">
+                    <li class="secondary-description__list-item">Йога</li>
+                    <li class="secondary-description__list-item">Пилатес</li>
+                    <li class="secondary-description__list-item">Аэробика</li>
+                    <li class="secondary-description__list-item">Танцы</li>
+                    <li class="secondary-description__list-item">Силовые тренировки</li>
                 </ul>
             </div>
         </section>
 
 
-        <section>
+        <section class="review">
             <div class="container">
-                <h2 class="title-large article-title-medium">Обзор нового филиала</h2>
+                <h2 class="review__title title-large article-title-medium">Обзор нового филиала</h2>
             </div>
             <div class="article-decor-wrapper article-decor-wrapper-2 article-mb-2 decor">
                 <div class="container">
-                    <button class="article-play-button">
-                        <img src="./images/play-icon.svg" width="24" height="24" alt="Запуск">
+                    <button class="review__play-button">
+                        <img class="review__play-button-img" src="./images/play-icon.svg" width="24" height="24" alt="Запуск">
                     </button>
-                    <img class="article-img" src="./images/gym-img.jpg" width="1220" height="512"
+                    <img class="review__img" src="./images/gym-img.jpg" width="1220" height="512"
                         alt="Тренажерные снаряды" />
                 </div>
             </div>
@@ -103,24 +104,25 @@
 
 
     <footer class="footer">
-        <div class="footer-top">
+        <div class="footer__top">
             <div class="container">
-                <a class="footer-logo" href="/">
-                    <img src="./images/logo-icon.svg" width="84" height="45" alt="Логотип Fit Studio">
+                <a class="footer__logo" href="/">
+                    <img class="footer__logo-icon" src="./images/logo-icon.svg" width="84" height="45"
+                        alt="Логотип Fit Studio">
                 </a>
-                <nav class="menu">
-                    <ul>
-                        <li><a href="#">Клубы</a></li>
-                        <li><a href="#">Тренировки</a></li>
-                        <li><a href="#">Абонементы</a></li>
-                        <li><a href="#">Программа лояльности</a></li>
-                        <li><a href="#">Контакты</a></li>
+                <nav class="footer__menu">
+                    <ul class="footer__menu-list">
+                        <li><a class="footer__menu-link" href="#">Клубы</a></li>
+                        <li><a class="footer__menu-link" href="#">Тренировки</a></li>
+                        <li><a class="footer__menu-link" href="#">Абонементы</a></li>
+                        <li><a class="footer__menu-link" href="#">Программа лояльности</a></li>
+                        <li><a class="footer__menu-link" href="#">Контакты</a></li>
                     </ul>
                 </nav>
             </div>
         </div>
-        <div class="container">
-            <p class="copyright">&copy; Copyright. Все права защищены</p>
+        <div class="footer__container">
+            <p class="footer__copyright">&copy; Copyright. Все права защищены</p>
         </div>
     </footer>
 
