@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="stylesheet" href="./css/index.css" />
   <link rel="shortcut icon" href="./icons/nike-favicon-48x48.ico" type="image/x-icon" />
-  <script defer src="./js/index.js" type="module"></script>
+  <script src="./js/index.js" type="module"></script>
   <title>Nike Air Mag</title>
 </head>
 
@@ -38,7 +38,8 @@
               <use class="header__actions-icon" href="./icons/sprite.svg#cart"></use>
             </svg>
           </button>
-          <button class="header__burger burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="header__menu">
+          <button class="header__burger burger" aria-label="Открыть меню" aria-expanded="false"
+            aria-controls="header__menu">
             <svg width="24" height="24">
               <use class="burger__icon-menu" href="./icons/sprite.svg#menu-burger"></use>
               <use class="burger__icon-cross" href="./icons/sprite.svg#menu-cross"></use>
@@ -50,7 +51,29 @@
     </div>
   </header>
 
-2
+  <main class="main">
+    <section class="hero">
+      <div class="container hero__container">
+        <header class="hero__header">
+          <ul class="hero__benefits-list">
+            <li class="hero__benefits-item">стиль</li>
+            <li class="hero__benefits-item">скорость</li>
+          </ul>
+          <h1 class="hero__title">Nike <span class="hero__title-accent">Air</span> Mag</h1>
+          <img class="hero__img" src="./images/nike-air-mag-1.png" width="846" height="713" alt="Кроссовок Nike Air Mag с желтым кольцом под подошвой">
+        </header>
+        <footer class="hero__footer">
+          <a class="hero__details" href="#">
+            Подробнее
+            <svg width="24" height="24">
+              <use class="hero__details-icon" href="./icons/main-sprite.svg#arrow-right"></use>
+            </svg>
+          </a>
+        </footer>
+      </div>
+    </section>
+  </main>
+
 </body>
 
 </html>
