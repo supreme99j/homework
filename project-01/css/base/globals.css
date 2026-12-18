@@ -1,0 +1,28 @@
+.page {
+  font-family: var(--font-family);
+  font-weight: 600;
+  color: var(--main-color);
+}
+
+.page__body {
+  min-width: 320px;
+  background-color: var(--bg-color);
+  overflow-x: hidden;
+  height: 300vw;
+}
+
+.page__body--no-scroll {
+  overflow-y: hidden;
+}
+
+.container {
+  max-width: var(--container-width);
+  padding: 0 var(--container-padding);
+  margin-inline: auto;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 1px solid var(--accent-color);
+  outline-offset: 2px;
+}
