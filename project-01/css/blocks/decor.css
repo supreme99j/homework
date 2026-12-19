@@ -1,0 +1,26 @@
+.hero__title::after {
+  content: "Within";
+  position: absolute;
+  top: 53px;
+  color: transparent;
+  font-family: var(--font-family);
+  font-weight: 600;
+  line-height: 98%;
+  z-index: var(--layer-negative);
+  -webkit-text-stroke: 3px rgba(255, 255, 255, 0.5);
+  font-size: clamp(48px, calc(48px + 349 * ((100vw - 320px) / 1080)), 397px);
+}
+
+@media (width >992px) {
+  .hero__title::after {
+    right: -53px;
+    -webkit-text-stroke: 3px rgba(255, 255, 255, 0.5);
+  }
+}
+
+@media (width <=992px) {
+  .hero__title::after {
+    right: 0px;
+    -webkit-text-stroke: 2px rgba(255, 255, 255, 0.5);
+  }
+}

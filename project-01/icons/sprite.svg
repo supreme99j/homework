@@ -24,9 +24,29 @@
       fill="white" />
   </symbol>
 
-  <symbol id="menu-cross" viewBox="0 0 24 24" fill="none">
-    <path d="M18 6L6 18M6 6L18 18" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-      stroke="white" />
+  <symbol id="menu-cross" viewBox="0 0 50 50">
+    <path
+      fill-rule="evenodd"
+      clip-rule="evenodd"
+      d="M12.843 8.428L8.432 12.843 20.978 25l-12.15 12.15 4.422 4.412L25 29.422l12.15 12.15 4.412-4.422L29.422 25l12.15-12.157-4.422-4.412L25 20.978 12.843 8.428z"
+      fill="#fff"
+    />
+  </symbol>
+
+  <symbol id="hero-arrow-right" viewBox="0 0 57 57" fill="none">
+    <path d="M1.25 28.25H55.25" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+      stroke="black" />
+    <path d="M28.25 1.25L55.25 28.25L28.25 55.25" stroke-width="2.5" stroke-linecap="round"
+      stroke-linejoin="round" stroke="black" />
+  </symbol>
+
+  <symbol id="arrow-right" viewBox="0 0 20.6255 20.5742" fill="none">
+    <path d="M13.1275 0L0 13.1275" stroke="rgb(20,20,20)" stroke-linecap="round"
+      stroke-linejoin="round" stroke-width="2"
+      transform="matrix(-0.707107,-0.707107,0.707107,-0.707107,10.2825,19.5684)"></path>
+    <path d="M13.1275 13.1275L0 13.1275L0 0" fill-rule="nonzero" stroke="rgb(20,20,20)"
+      stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+      transform="matrix(-0.707107,-0.707107,0.707107,-0.707107,10.2825,19.5684)"></path>
   </symbol>
 
 </svg>

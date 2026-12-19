@@ -39,7 +39,7 @@
                 <use class="header__actions-icon" href="./icons/sprite.svg#search"></use>
               </svg>
             </button>
-            <button class="header__burger burger" aria-label="Open menu" aria-expanded="false"
+            <button class="header__actions-button header__burger burger" aria-label="Open menu" aria-expanded="false"
               aria-controls="header__menu">
               <svg width="25" height="25">
                 <use class="burger__icon-menu" href="./icons/sprite.svg#menu-burger"></use>
@@ -53,7 +53,75 @@
     </div> <!-- header__container -->
   </header>
 
-  <!-- Main -->
+  <main class="main">
+
+    <section class="hero">
+      <div class="container hero__container">
+        <div class="hero__inner">
+          <h1 class="hero__title">Power from within</h1>
+        </div>
+      </div>
+
+      <div class="hero__img-container">
+        <button class="hero__button">
+          <svg class="hero__button-icon">
+            <use href="./icons/sprite.svg#hero-arrow-right"></use>
+          </svg>
+        </button>
+        <picture srcset="./img/hero-img.webp" type="image/webp">
+          <img class="hero__img" src="./img/hero-img.jpg" alt="Спортсмен держит в руках гриф">
+        </picture>
+      </div>
+    </section>
+
+    <section class="services">
+      <div class="services__container">
+
+        <article class="services__item">
+          <header class="services__item-header">
+            <h3 class="services__item-title">Fitness</h3>
+          </header>
+          <p class="services__item-description">Improve your strength</p>
+          <footer class="services__item-footer">
+            <a class="services__item-link" href="#">Get started</a>
+            <svg class="services__item-icon">
+              <use href="./icons/sprite.svg#arrow-right"></use>
+            </svg>
+          </footer>
+        </article>
+
+        <article class="services__item">
+          <header class="services__item-header">
+            <h3 class="services__item-title">Bodybuilding</h3>
+          </header>
+          <p class="services__item-description">Get best body shapes</p>
+          <footer class="services__item-footer">
+            <a class="services__item-link" href="#">Get started</a>
+            <svg class="services__item-icon">
+              <use href="./icons/sprite.svg#arrow-right"></use>
+            </svg>
+          </footer>
+        </article>
+
+        <article class="services__item">
+          <header class="services__item-header">
+            <h3 class="services__item-title">Crossfit</h3>
+          </header>
+          <p class="services__item-description">The best dietary plans</p>
+          <footer class="services__item-footer">
+            <a class="services__item-link" href="#">Get started</a>
+            <svg class="services__item-icon">
+              <use href="./icons/sprite.svg#arrow-right"></use>
+            </svg>
+          </footer>
+        </article>
+
+
+
+      </div>
+    </section>
+
+  </main>
 
   <!-- Footer -->
 
