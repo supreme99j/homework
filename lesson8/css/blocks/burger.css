@@ -4,7 +4,7 @@
   }
 }
 
-@media (width <=768px) {
+@media (width <= 768px) {
   .burger {
     position: relative;
     display: flex;

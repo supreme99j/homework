@@ -8,7 +8,7 @@
   }
 }
 
-@media (width <=576px) {
+@media (width <= 576px) {
   .hero {
     padding-bottom: 80px;
   }
@@ -28,7 +28,7 @@
   }
 }
 
-@media (width <=768px) and (width > 576px) {
+@media (width <= 768px) and (width > 576px) {
   .hero__container {
     padding-top: 20px;
   }
@@ -40,13 +40,13 @@
   flex-grow: 1;
 }
 
-@media (width >768px) {
+@media (width > 768px) {
   .hero__header {
     align-items: center;
   }
 }
 
-@media (width <=768px) {
+@media (width <= 768px) {
   .hero__header {
     flex-direction: column;
   }
@@ -58,7 +58,7 @@
   gap: 5px;
 }
 
-@media (width >768px) {
+@media (width > 768px) {
   .hero__benefits-list {
     position: absolute;
     left: 0;
@@ -73,13 +73,13 @@
   color: var(--secondary-color);
 }
 
-@media (width >768px) {
+@media (width > 768px) {
   .hero__benefits-item {
     font-size: 16px;
   }
 }
 
-@media (width <=768px) {
+@media (width <= 768px) {
   .hero__benefits-item {
     font-size: 14px;
   }

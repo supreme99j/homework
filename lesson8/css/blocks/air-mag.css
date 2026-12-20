@@ -38,7 +38,7 @@
   }
 }
 
-@media (width <=768px) {
+@media (width <= 768px) {
   .air-mag__description {
     flex-direction: column;
     padding-bottom: 15px;
@@ -60,7 +60,7 @@
 }
 
 
-@media (width <=992px) {
+@media (width <= 992px) {
   .air-mag__info-wrapper {
     flex-direction: column;
     gap: 0px;
@@ -81,7 +81,7 @@
   }
 }
 
-@media (width <=992px) {
+@media (width <= 992px) {
   .air-mag__info-list {
     gap: 20px;
     max-width: 700px;

@@ -12,6 +12,7 @@
 
 .header--fixed {
   box-shadow: 0 0 20px var(--shadow-color);
+  overflow-y: hidden;
 }
 
 .header__container {
@@ -20,7 +21,7 @@
   justify-content: space-between;
 }
 
-@media (width >768px) {
+@media (width > 768px) {
   .header__logo {
     /* min-width 992px, max-width 1440px */
     margin-right: clamp(30px, -11.585rem + 21.21vw, 120px);
@@ -30,7 +31,7 @@
   }
 }
 
-@media (width <=768px) {
+@media (width <= 768px) {
   .header__menu {
     position: fixed;
     top: 0;
@@ -65,13 +66,13 @@
   align-items: center;
 }
 
-@media (width >992px) {
+@media (width > 992px) {
   .header__controls {
     gap: 60px;
   }
 }
 
-@media (width <=992px) {
+@media (width <= 992px) {
   .header__controls {
     gap: 30px;
   }
@@ -116,13 +117,13 @@
   gap: 20px;
 }
 
-@media (width >768px) {
+@media (width > 768px) {
   .header__actions {
     gap: 20px;
   }
 }
 
-@media (width <=768px) {
+@media (width <= 768px) {
   .header__actions {
     gap: 30px;
   }
