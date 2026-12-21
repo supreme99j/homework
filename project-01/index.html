@@ -5,6 +5,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="shortcut icon" href="./icons/pulse-favicon-48x48.ico" type="image/x-icon" />
+  <!-- Link Swiper's CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css" />
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
   <link rel="stylesheet" href="./css/index.css" />
   <script src="./js/index.js" type="module"></script>
   <title>Pulse Fitness Center</title>
@@ -41,7 +45,7 @@
             </button>
             <button class="header__actions-button header__burger burger" aria-label="Open menu" aria-expanded="false"
               aria-controls="header__menu">
-              <svg width="25" height="25">
+              <svg width="29" height="29">
                 <use class="burger__icon-menu" href="./icons/sprite.svg#menu-burger"></use>
                 <use class="burger__icon-cross" href="./icons/sprite.svg#menu-cross"></use>
               </svg>
@@ -68,7 +72,8 @@
             <use href="./icons/sprite.svg#hero-arrow-right"></use>
           </svg>
         </button>
-        <picture srcset="./img/hero-img.webp" type="image/webp">
+        <picture>
+          <source srcset="./img/hero-img.webp" type="image/webp">
           <img class="hero__img" src="./img/hero-img.jpg" alt="Спортсмен держит в руках гриф">
         </picture>
       </div>
@@ -120,6 +125,105 @@
 
       </div>
     </section>
+
+
+
+
+    <section class="product">
+      <div class="container product__container">
+        <div class="product__text">
+          <div class="product__text-inner">
+            <h2 class="product__title">Be <strong class="product__title-accent">better</strong></h2>
+            <div class="product__paragraphs">
+              <h4 class="product__sub-title">Our story</h4>
+              <p class="product__paragraph">Ac nec est ultrices varius morbi et non. Donec quam sed eget purus.
+                Elementum sed malesuada senectus feugiat faucibus morbi a neque ultricies. Nisl maecenas eget ultricies
+                in lobortis.</p>
+              <h4 class="product__sub-title">Our mission</h4>
+              <p class="product__paragraph">Ac nec est ultrices varius morbi et non. Donec quam sed eget purus.
+                Elementum sed malesuada senectus feugiat.</p>
+            </div>
+            <button class="product__button about__button about__button--light">Read more</button>
+          </div>
+        </div>
+
+
+        <div class="swiper product__slider">
+          <div class="swiper-wrapper product__slider-wrapper">
+            <div class="swiper-slide product__slider-slide pulse-mark-print">
+              <div class="product__specifications">
+                <div class="product__specification-1">
+                  <div class="product__specification-inner">
+                    <h4 class="product__specification-weight">24G</h4>
+                    <p class="product__specification-substance">PROTEIN</p>
+                  </div>
+                </div>
+                <div class="product__specification-2">
+                  <div class="product__specification-inner">
+                    <h4 class="product__specification-weight">5.5G</h4>
+                    <p class="product__specification-substance">BCAAS</p>
+                  </div>
+                </div>
+              </div>
+              <picture>
+                <source srcset="./img/products/product-1.webp" type="image/webp">
+                <img class="product__slide-img" src="./img/products/product-1.png" alt="Whey protein capacity">
+            </div>
+            <div class="swiper-slide product__slider-slide pulse-mark-print">
+              <div class="product__specifications">
+                <div class="product__specification-1">
+                  <div class="product__specification-inner">
+                    <h4 class="product__specification-weight">33G</h4>
+                    <p class="product__specification-substance">PROTEIN</p>
+                  </div>
+                </div>
+                <div class="product__specification-2">
+                  <div class="product__specification-inner">
+                    <h4 class="product__specification-weight">5.1G</h4>
+                    <p class="product__specification-substance">BCAAS</p>
+                  </div>
+                </div>
+              </div>
+              <picture>
+                <source srcset="./img/products/product-1.webp" type="image/webp">
+                <img class="product__slide-img" src="./img/products/product-1.png" alt="Whey protein capacity">
+            </div>
+            <div class="swiper-slide product__slider-slide">
+              <div class="product__specifications">
+                <div class="product__specification-1">
+                  <div class="product__specification-inner">
+                    <h4 class="product__specification-weight">24G</h4>
+                    <p class="product__specification-substance">PROTEIN</p>
+                  </div>
+                </div>
+                <div class="product__specification-2">
+                  <div class="product__specification-inner">
+                    <h4 class="product__specification-weight">5.5G</h4>
+                    <p class="product__specification-substance">BCAAS</p>
+                  </div>
+                </div>
+              </div>
+              <picture>
+                <source srcset="./img/products/product-1.webp" type="image/webp">
+                <img class="product__slide-img" src="./img/products/product-1.png" alt="Whey protein capacity">
+            </div>
+            <div class="swiper-slide product__slider-slide pulse-mark-print">
+              
+              <picture>
+                <source srcset="./img/products/product-1.webp" type="image/webp">
+                <img class="product__slide-img" src="./img/products/product-1.png" alt="Whey protein capacity">
+            </div>
+          </div>
+          <div class="swiper-pagination product__slider-pagination"></div>
+        </div>
+
+
+      </div>
+    </section>
+
+
+
+
 
   </main>
 

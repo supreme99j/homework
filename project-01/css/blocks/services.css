@@ -9,7 +9,7 @@
   }
 }
 
-@media (width <=768px) {
+@media (width <= 768px) {
   .services__container {
     grid-template-columns: 1fr;
   }
@@ -24,31 +24,37 @@
   transition: background-color var(--transition-time);
 }
 
-@media (width >1200px) {
+@media (width > 1200px) {
   .services__item {
     padding: 56px 68px 53px 56px;
   }
 }
 
-@media (width <=1200px) {
+@media (width <= 1200px) {
   .services__item {
-    padding: 34px 60px 34px 34px;    
+    padding: 34px 60px 34px 34px;
   }
 }
 
-@media (width <=992px) {
+@media (width <= 992px) {
   .services__item {
-    padding: 24px 40px 24px 24px;  
+    padding: 24px 40px 24px 24px;
   }
 }
 
-@media (width > 768px) {
+@media (width > 1200px) {
   .services__item {
     height: 396px;
   }
 }
 
-@media (width <=768px) {
+@media (width <= 1200px) {
+  .services__item {
+    height: 284px;
+  }
+}
+
+@media (width <= 768px) {
   .services__item {
     height: auto;
   }
@@ -92,13 +98,21 @@
   color: var(--secondary-color);
 }
 
+@media (width > 1200px) {
+  .services__item-description {
+    font-size: 42px;
+  }
+}
+
+@media (width <= 1200px) {
+  .services__item-description {
+    font-size: 32px;
+  }
+}
+
 @media (width > 768px) {
   .services__item-header {
     font-size: 20px;
-  }
-
-  .services__item-description {
-    font-size: 42px;
   }
 
   .services__item-link {
@@ -106,7 +120,7 @@
   }
 }
 
-@media (width <=768px) {
+@media (width <= 768px) {
   .services__item-header {
     font-size: 14px;
   }
@@ -131,9 +145,14 @@
 .services__item-icon {
   width: 20px;
   height: 20px;
+  transition: transform var(--transition-time);
 }
 
 .services__item-link:focus-visible {
   outline: 2px solid var(--accent-color);
   outline-offset: 4px;
+}
+
+.services__item:hover .services__item-icon {
+  transform: translateX(4px) scale(1.2);
 }

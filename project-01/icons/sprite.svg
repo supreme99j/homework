@@ -24,13 +24,10 @@
       fill="white" />
   </symbol>
 
-  <symbol id="menu-cross" viewBox="0 0 50 50">
+  <symbol id="menu-cross" viewBox="264.8 264.8 494.4 494.4" fill="none">
     <path
-      fill-rule="evenodd"
-      clip-rule="evenodd"
-      d="M12.843 8.428L8.432 12.843 20.978 25l-12.15 12.15 4.422 4.412L25 29.422l12.15 12.15 4.412-4.422L29.422 25l12.15-12.157-4.422-4.412L25 20.978 12.843 8.428z"
-      fill="#fff"
-    />
+      d="M697.4 759.2l61.8-61.8L573.8 512l185.4-185.4-61.8-61.8L512 450.2 326.6 264.8l-61.8 61.8L450.2 512 264.8 697.4l61.8 61.8L512 573.8z"
+      fill="#fff" />
   </symbol>
 
   <symbol id="hero-arrow-right" viewBox="0 0 57 57" fill="none">
