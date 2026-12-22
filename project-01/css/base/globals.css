@@ -123,9 +123,6 @@ button:focus-visible {
   }
 }
 
-
-
-
 .pulse-mark-print::after {
   content: "";
   position: absolute;
@@ -168,7 +165,6 @@ button:focus-visible {
     height: 50px;
   }
 }
-
 
 @keyframes spin-ccw {
   to {

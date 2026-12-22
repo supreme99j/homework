@@ -60,11 +60,23 @@
 
 .hero__img {
   display: block;
+  width: 100%;
+  max-height: 519px;
+  min-height: 280px;
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+  filter: grayscale(100%);
+
+
+
+
+  /*
+  display: block;
   margin-inline: auto;
   width: 100%;
   height: clamp(160px, calc(33.24vw + 53.6px), 519px);
   object-fit: cover;
-  filter: grayscale(100%);
   /*transition: filter var(--transition-time);*/
 }
 

@@ -74,7 +74,7 @@
         </button>
         <picture>
           <source srcset="./img/hero-img.webp" type="image/webp">
-          <img class="hero__img" src="./img/hero-img.jpg" alt="Спортсмен держит в руках гриф">
+          <img class="hero__img" src="./img/hero-img.jpg" alt="Athlete is holding a barbell in his hands">
         </picture>
       </div>
     </section>
@@ -121,13 +121,8 @@
           </footer>
         </article>
 
-
-
       </div>
     </section>
-
-
-
 
     <section class="product">
       <div class="container product__container">
@@ -167,7 +162,8 @@
               </div>
               <picture>
                 <source srcset="./img/products/product-1.webp" type="image/webp">
-                <img class="product__slide-img" src="./img/products/product-1.png" alt="Whey protein capacity">
+                <img class="product__slide-img" src="./img/products/product-1.png" alt="Whey protein capacity"
+                  loading="lazy" />
             </div>
             <div class="swiper-slide product__slider-slide pulse-mark-print">
               <div class="product__specifications">
@@ -186,7 +182,8 @@
               </div>
               <picture>
                 <source srcset="./img/products/product-1.webp" type="image/webp">
-                <img class="product__slide-img" src="./img/products/product-1.png" alt="Whey protein capacity">
+                <img class="product__slide-img" src="./img/products/product-1.png" alt="Whey protein capacity"
+                  loading="lazy" />
             </div>
             <div class="swiper-slide product__slider-slide">
               <div class="product__specifications">
@@ -205,13 +202,15 @@
               </div>
               <picture>
                 <source srcset="./img/products/product-1.webp" type="image/webp">
-                <img class="product__slide-img" src="./img/products/product-1.png" alt="Whey protein capacity">
+                <img class="product__slide-img" src="./img/products/product-1.png" alt="Whey protein capacity"
+                  loading="lazy" />
             </div>
             <div class="swiper-slide product__slider-slide pulse-mark-print">
-              
+
               <picture>
                 <source srcset="./img/products/product-1.webp" type="image/webp">
-                <img class="product__slide-img" src="./img/products/product-1.png" alt="Whey protein capacity">
+                <img class="product__slide-img" src="./img/products/product-1.png" alt="Whey protein capacity"
+                  loading="lazy" />
             </div>
           </div>
           <div class="swiper-pagination product__slider-pagination"></div>
@@ -221,10 +220,116 @@
       </div>
     </section>
 
+    <section class="marquee">
+      <div class="marquee__track">
+        <ul class="marquee__list">
+          <li class="marquee__item">APPROACH</li>
+          <li class="marquee__item">CARDIO</li>
+          <li class="marquee__item">KICKBOX</li>
+          <li class="marquee__item">JIU-JITSU</li>
+          <li class="marquee__item">BOXING</li>
+        </ul>
+        <ul class="marquee__list" aria-hidden="true">
+          <li class="marquee__item">APPROACH</li>
+          <li class="marquee__item">CARDIO</li>
+          <li class="marquee__item">KICKBOX</li>
+          <li class="marquee__item">JIU-JITSU</li>
+          <li class="marquee__item">BOXING</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="categories">
+      <ul class="categories__list">
+        <li class="categories__item">
+          <a class="categories__link" href="##">
+            <picture>
+              <source srcset="./img/categories/gear.webp" type="image/webp">
+              <img class="categories__img" src="./img/categories/gear.jpg" alt="Rope workout" loading="lazy" />
+            </picture>
+            <div class="categories__title-wrapper">
+              <p class="categories__title">Gear</p>
+              <svg class="categories__item-icon">
+                <use href="./icons/sprite.svg#arrow-right"></use>
+              </svg>
+            </div>
+          </a>
+        </li>
+        <li class="categories__item">
+          <a class="categories__link" href="##">
+            <picture>
+              <source srcset="./img/categories/acessories.webp" type="image/webp">
+              <img class="categories__img" src="./img/categories/acessories.jpg" alt="Sports equipment"
+                loading="lazy" />
+            </picture>
+            <div class="categories__title-wrapper">
+              <p class="categories__title">Acessories</p>
+              <svg class="categories__item-icon">
+                <use href="./icons/sprite.svg#arrow-right"></use>
+              </svg>
+            </div>
+          </a>
+        </li>
+        <li class="categories__item">
+          <a class="categories__link" href="##">
+            <picture>
+              <source srcset="./img/categories/design.webp" type="image/webp">
+              <img class="categories__img" src="./img/categories/design.jpg" alt="Woman performs dumbbell swings"
+                loading="lazy" />
+            </picture>
+            <div class="categories__title-wrapper">
+              <p class="categories__title">Design</p>
+              <svg class="categories__item-icon">
+                <use href="./icons/sprite.svg#arrow-right"></use>
+              </svg>
+            </div>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <section id="our-programs" class="our-program cards-section">
+      <div class="container cards-section-container">
+        <h2 class="cards-section__title">Our programs</h2>
+        <p class="cards-section__quote">Ac nec est ultrices varius morbi et non. Donec quam sed eget purus. Elementum
+          sed malesuada senectus.</p>
+        <div class="cards-section__list">
+          <div class="cards-section__item">
+            <picture>
+              <source srcset="./img/our-programs/gym-day.webp" type="image/webp">
+              <img class="cards-section__img" src="./img/our-programs/gym-day.jpg" alt="Woman kicks a person"
+                loading="lazy" />
+            </picture>
+            <div class="cards-section__description">Coaching strength</div>
+            <h3 class="cards-section__item-name">Gym day</h3>
+          </div>
+          <div class="cards-section__item">
+            <picture>
+              <source srcset="./img/our-programs/cardio-workout.webp" type="image/webp">
+              <img class="cards-section__img" src="./img/our-programs/cardio-workout.jpg" alt="Person pulls a kettlebell"
+                loading="lazy" />
+            </picture>
+            <div class="cards-section__description">Coaching strength</div>
+            <h3 class="cards-section__item-name">Cardio workout</h3>
+          </div>
+          <div class="cards-section__item">
+            <picture>
+              <source srcset="./img/our-programs/body-strngth.webp" type="image/webp">
+              <img class="cards-section__img" src="./img/our-programs/body-strngth.jpg" alt="Woman with pink dreadlocks holds a plank position"
+                loading="lazy" />
+            </picture>
+            <div class="cards-section__description">Coaching strength</div>
+            <h3 class="cards-section__item-name">Body strength</h3>
+          </div>
+          
+        </div>
+      </div>
+    </section>
 
 
 
 
+    
   </main>
 
   <!-- Footer -->

@@ -3,6 +3,7 @@
 @import "./base/fonts.css";
 @import "./base/vars.css";
 @import "./base/globals.css";
+@import "./base/cards-section.css";
 
 /* blocks */
 @import "./blocks/header.css";
@@ -12,3 +13,5 @@
 @import "./blocks/hero.css";
 @import "./blocks/services.css";
 @import "./blocks/product.css";
+@import "./blocks/marquee.css";
+@import "./blocks/categories.css";
