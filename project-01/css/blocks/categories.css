@@ -28,7 +28,8 @@
 .categories__img {
   display: block;
   width: 100%;
-  transition: transform calc(var(--transition-time) * 4), filter calc(var(--transition-time) * 3);
+  transition: transform calc(var(--transition-time) * 4),
+    filter calc(var(--transition-time) * 3);
 }
 
 .categories__title-wrapper {
@@ -84,11 +85,11 @@
 
 .categories__title,
 .categories__item-icon {
-  transition: transform calc(var(--transition-time) * 2), letter-spacing calc(var(--transition-time) * 2);
+  transition: transform var(--transition-time), letter-spacing var(--transition-time);
 }
 
 .categories__item {
-  transition: opacity calc(var(--transition-time) * 2), filter calc(var(--transition-time) * 2);
+  transition: opacity var(--transition-time), filter var(--transition-time);
 }
 
 @media (hover: hover) {
@@ -96,36 +97,26 @@
     filter: grayscale(0.85) brightness(0.9);
   }
 
-  .categories__link:hover .categories__img,
-  .categories__link:focus-visible .categories__img {
+  .categories__link:hover .categories__img {
     transform: scale(1.12);
     filter: none;
   }
 
-  .categories__link:hover .categories__title-wrapper::before,
-  .categories__link:focus-visible .categories__title-wrapper::before {
+  .categories__link:hover .categories__title-wrapper::before {
     transform: scaleY(1);
   }
 
-  .categories__link:hover .categories__title,
-  .categories__link:focus-visible .categories__title {
+  .categories__link:hover .categories__title {
     transform: translateX(12px);
     letter-spacing: 0.18em;
   }
 
-  .categories__link:hover .categories__item-icon,
-  .categories__link:focus-visible .categories__item-icon {
+  .categories__link:hover .categories__item-icon {
     transform: translate(6px, -6px) rotate(-45deg) scale(1.2);
   }
 
   .categories__list:has(.categories__link:hover) .categories__item:not(:hover) {
-    opacity: 0.45;
+    opacity: 1;
     filter: grayscale(1);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  * {
-    transition: none !important;
   }
 }
