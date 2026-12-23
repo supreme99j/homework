@@ -36,7 +36,7 @@
   }
 }
 
-@media (width <=576px) {
+@media (width <= 576px) {
   .top-models__product-link {
     padding: 20px;
   }
