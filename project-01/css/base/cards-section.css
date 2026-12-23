@@ -1,13 +1,10 @@
-.cards-section {
-  margin-bottom: 136px;
-}
-
 .cards-section__container {
   position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
+  margin-bottom: 136px;
 }
 
 .cards-section__title {

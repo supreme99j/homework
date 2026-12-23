@@ -18,6 +18,7 @@
 .main {
   max-width: 1920px;
   margin-inline: auto;
+  overflow: hidden;
 }
 
 .container {
@@ -172,8 +173,57 @@ button:focus-visible {
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .product__slider-slide::after {
-    animation: none;
+.view-full {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 27px;
+  overflow: hidden;
+  isolation: isolate;
+  transition: color var(--transition-time);
+  padding-block: 32px;
+  font-family: var(--second-family);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 144%;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--secondary-color);
+  background-color: var(--accent-color);
+  text-transform: uppercase;
+}
+
+.view-full__link-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.view-full::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-color: var(--main-color);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform calc(var(--transition-time) * 2);
+}
+
+.view-full__link-icon {
+  transition: transform calc(var(--transition-time) * 2);
+}
+
+@media (any-hover:hover) {
+  .view-full:hover {
+    color: var(--accent-color);
+  }
+
+  .view-full:hover::before {
+    transform: scaleX(1);
+  }
+
+  .view-full:hover .view-full__link-icon {
+    transform: translateX(10px);
   }
 }
