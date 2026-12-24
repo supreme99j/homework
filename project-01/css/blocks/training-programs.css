@@ -1,0 +1,133 @@
+
+.training-programs__list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.training-programs__item {
+  min-width: 0;
+}
+
+.training-programs__card {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  height: 100%;
+  color: inherit;
+  text-decoration: none;
+}
+
+.training-programs__image-wrapper {
+  position: relative;
+  overflow: hidden;
+  min-width: 0;
+}
+
+.training-programs__image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.training-programs__image-wrapper::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--accent-color);
+  opacity: 0;
+  transform: rotate(180deg);
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.training-programs__card:hover .training-programs__image-wrapper::after {
+  opacity: 0.4;
+}
+
+.training-programs__content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 128px 79px 128px 52px;
+  background-color: var(--secondary-bg-color);
+}
+
+.training-programs__category {
+  margin-bottom: 10px;
+  font-family: var(--second-family);
+  font-weight: 600;
+  font-size: 20px;
+  letter-spacing: 0.2em;
+  color: var(--accent-color);
+}
+
+.training-programs__title {
+  margin-bottom: 10px;
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 42px;
+  color: var(--main-color);
+}
+
+.training-programs__description {
+  margin-bottom: 30px;
+  font-family: var(--second-family);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 169%;
+  color: var(--paragraph-color);
+}
+
+.training-programs__link {
+  display: inline-block;
+  align-self: flex-start;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--accent-color);
+  font-family: var(--second-family);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 144%;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--main-color);
+}
+
+@media (max-width: 1400px) {
+  .training-programs__content {
+    padding: 60px 30px;
+  }
+
+  .training-programs__title {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 768px) {
+  .training-programs__list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .training-programs__card {
+    grid-template-columns: 1fr;
+  }
+
+  .training-programs__image-wrapper {
+    aspect-ratio: 1 / 1;
+  }
+
+  .training-programs__content {
+    padding: 40px 25px;
+  }
+}
+
+@media (width > 768px) {
+  .training-programs__item:nth-child(n + 3) .training-programs__image-wrapper {
+    order: 1;
+  }
+}

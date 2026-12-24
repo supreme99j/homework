@@ -10,6 +10,7 @@
   <!-- Swiper JS -->
   <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
   <link rel="stylesheet" href="./css/index.css" />
+  <script src="./js/fslightbox.js" type="module"></script>
   <script src="./js/index.js" type="module"></script>
   <title>Pulse Fitness Center</title>
 </head>
@@ -288,9 +289,9 @@
       </ul>
     </section>
 
-    <section id="our-programs" class="our-program cards-section">
-      <div class="container cards-section__container">
-        <h2 class="cards-section__title">Our programs</h2>
+    <section class="our-program cards-section">
+      <div class="container cards-section__container our-program__container">
+        <h2 class="cards-section__title our-program__title">Our programs</h2>
         <p class="cards-section__quote">Ac nec est ultrices varius morbi et non. Donec quam sed eget purus. Elementum
           sed malesuada senectus.</p>
         <div class="cards-section__list">
@@ -362,6 +363,530 @@
             <cite class="testimonial__author">Monica Belsley</cite>
           </figcaption>
         </figure>
+      </div>
+    </section>
+
+    <section class="about-us">
+      <div class="about-us__container">
+        <div class="about-us__list">
+          <details class="about-us__item" name="about-us" open>
+            <summary class="about-us__title">Pulse</summary>
+            <div class="about-us__content">
+              <div class="about-us__block">
+                <h3 class="about-us__block-title">Best gym</h3>
+                <p class="about-us__text">Ac nec est ultrices varius morbi et non. Donec quam sed eget purus. Elementum
+                  sed malesuada senectus feugiat faucibus morbi a neque ultricies. Nisl maecenas eget ultricies in
+                  lobortis.</p>
+              </div>
+              <div class="about-us__block">
+                <h3 class="about-us__block-title">Our plan</h3>
+                <p class="about-us__text">Ac nec est ultrices varius morbi et non. Donec quam sed eget purus. Elementum
+                  sed malesuada senectus feugiat.</p>
+              </div>
+              <div class="about-us__block">
+                <h3 class="about-us__block-title">Technique</h3>
+                <p class="about-us__text">Ac nec est ultrices varius morbi et non. Donec quam sed eget purus. Elementum
+                  sed malesuada senectus feugiat. At faucibus morbi a neque ultricies. Nisl maecenas eget ultricies in
+                  lobortis. Nec quam sed eget purus. Elementum sed malesuada senectus</p>
+              </div>
+            </div>
+          </details>
+
+          <details class="about-us__item" name="about-us">
+            <summary class="about-us__title">Our story</summary>
+            <div class="about-us__content">
+              <div class="about-us__block">
+                <h3 class="about-us__block-title">Lorem ipsum 1</h3>
+                <p class="about-us__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
+                  incididunt ut labore et dolore magna aliqua.</p>
+              </div>
+              <div class="about-us__block">
+                <h3 class="about-us__block-title">Lorem ipsum</h3>
+                <p class="about-us__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
+                  incididunt ut labore et dolore magna aliqua.</p>
+              </div>
+              <div class="about-us__block">
+                <h3 class="about-us__block-title">Lorem ipsum</h3>
+                <p class="about-us__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
+                  incididunt ut labore et dolore magna aliqua.</p>
+              </div>
+            </div>
+          </details>
+
+          <details class="about-us__item" name="about-us">
+            <summary class="about-us__title">Approach</summary>
+            <div class="about-us__content">
+              <div class="about-us__block">
+                <h3 class="about-us__block-title">Lorem ipsum 2</h3>
+                <p class="about-us__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
+                  incididunt ut labore et dolore magna aliqua.</p>
+              </div>
+              <div class="about-us__block">
+                <h3 class="about-us__block-title">Lorem ipsum</h3>
+                <p class="about-us__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
+                  incididunt ut labore et dolore magna aliqua.</p>
+              </div>
+              <div class="about-us__block">
+                <h3 class="about-us__block-title">Lorem ipsum</h3>
+                <p class="about-us__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
+                  incididunt ut labore et dolore magna aliqua.</p>
+              </div>
+            </div>
+          </details>
+
+          <details class="about-us__item" name="about-us">
+            <summary class="about-us__title">Our plan</summary>
+            <div class="about-us__content">
+              <div class="about-us__block">
+                <h3 class="about-us__block-title">Lorem ipsum 3</h3>
+                <p class="about-us__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
+                  incididunt ut labore et dolore magna aliqua.</p>
+              </div>
+              <div class="about-us__block">
+                <h3 class="about-us__block-title">Lorem ipsum</h3>
+                <p class="about-us__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
+                  incididunt ut labore et dolore magna aliqua.</p>
+              </div>
+              <div class="about-us__block">
+                <h3 class="about-us__block-title">Lorem ipsum</h3>
+                <p class="about-us__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
+                  incididunt ut labore et dolore magna aliqua.</p>
+              </div>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="statistical-indicators">
+      <ul class="statistical-indicators__list">
+        <li class="statistical-indicators__item">
+          <h3 class="statistical-indicators__value">6</h3>
+          <p class="statistical-indicators__criterion">YEARS OF EXPERIENCES</p>
+        </li>
+        <li class="statistical-indicators__item">
+          <h3 class="statistical-indicators__value">20</h3>
+          <p class="statistical-indicators__criterion">SELECTED TRAINER</p>
+        </li>
+        <li class="statistical-indicators__item">
+          <h3 class="statistical-indicators__value">120K</h3>
+          <p class="statistical-indicators__criterion">CALORIES BURNED</p>
+        </li>
+        <li class="statistical-indicators__item">
+          <h3 class="statistical-indicators__value">432</h3>
+          <p class="statistical-indicators__criterion">HAPPY MEMBERS</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="training-programs">
+      <ul class="training-programs__list">
+
+        <li class="training-programs__item">
+          <a href="#" class="training-programs__card">
+            <div class="training-programs__image-wrapper">
+              <img class="training-programs__image" src="./img/training-programs/best-gym.jpg" alt="Best gym">
+            </div>
+            <div class="training-programs__content">
+              <p class="training-programs__category">TRAINING</p>
+              <h3 class="training-programs__title">BEST GYM</h3>
+              <p class="training-programs__description">
+                Ac nec est ultrices varius morbi et non. Donec quam sed eget purus. Elementum sed
+              </p>
+              <span class="training-programs__link">READ MORE</span>
+            </div>
+          </a>
+        </li>
+
+        <li class="training-programs__item">
+          <a href="#" class="training-programs__card">
+            <div class="training-programs__image-wrapper">
+              <img class="training-programs__image" src="./img/training-programs/weight-loss.jpg"
+                alt="Weight loss training">
+            </div>
+            <div class="training-programs__content">
+              <p class="training-programs__category">TRAINING</p>
+              <h3 class="training-programs__title">WEIGHT LOSS</h3>
+              <p class="training-programs__description">
+                Ac nec est ultrices varius morbi et non. Donec quam sed eget purus. Elementum sed
+              </p>
+              <span class="training-programs__link">READ MORE</span>
+            </div>
+          </a>
+        </li>
+
+        <li class="training-programs__item">
+          <a href="#" class="training-programs__card">
+            <div class="training-programs__image-wrapper">
+              <img class="training-programs__image" src="./img/training-programs/best-equipment.jpg"
+                alt="Best gym equipment">
+            </div>
+            <div class="training-programs__content">
+              <p class="training-programs__category">TRAINING</p>
+              <h3 class="training-programs__title">BEST EQUIPMENT</h3>
+              <p class="training-programs__description">
+                Ac nec est ultrices varius morbi et non. Donec quam sed eget purus. Elementum sed
+              </p>
+              <span class="training-programs__link">READ MORE</span>
+            </div>
+          </a>
+        </li>
+
+        <li class="training-programs__item">
+          <a href="#" class="training-programs__card">
+            <div class="training-programs__image-wrapper">
+              <img class="training-programs__image" src="./img/training-programs/nutrition-plan.jpg"
+                alt="Nutrition plan">
+            </div>
+            <div class="training-programs__content training-programs__content--decor">
+              <p class="training-programs__category">TRAINING</p>
+              <h3 class="training-programs__title">NUTRITION PLAN</h3>
+              <p class="training-programs__description">
+                Ac nec est ultrices varius morbi et non. Donec quam sed eget purus. Elementum sed
+              </p>
+              <span class="training-programs__link">READ MORE</span>
+            </div>
+          </a>
+        </li>
+
+      </ul>
+    </section>
+
+    <section class="timetable">
+      <div class="timetable__container">
+        <h2 class="timetable__heading">Classes timetable</h2>
+
+        <fieldset class="timetable__filters">
+          <legend class="visually-hidden">Training category</legend>
+          <label class="timetable__filter">
+            <input class="timetable__radio visually-hidden" type="radio" name="timetable-filter" id="filter-all"
+              checked>
+            <span class="timetable__filter-text">All training</span>
+          </label>
+          <label class="timetable__filter">
+            <input class="timetable__radio visually-hidden" type="radio" name="timetable-filter"
+              id="filter-bodybuilding">
+            <span class="timetable__filter-text">Bodybuilding</span>
+          </label>
+          <label class="timetable__filter">
+            <input class="timetable__radio visually-hidden" type="radio" name="timetable-filter" id="filter-cardio">
+            <span class="timetable__filter-text">Cardio</span>
+          </label>
+          <label class="timetable__filter">
+            <input class="timetable__radio visually-hidden" type="radio" name="timetable-filter" id="filter-gym">
+            <span class="timetable__filter-text">Gym</span>
+          </label>
+          <label class="timetable__filter">
+            <input class="timetable__radio visually-hidden" type="radio" name="timetable-filter"
+              id="filter-powerlifting">
+            <span class="timetable__filter-text">Powerlifting</span>
+          </label>
+        </fieldset>
+
+        <div class="timetable__wrapper">
+          <table class="timetable__table">
+            <thead>
+              <tr>
+                <td class="timetable__cell"></td>
+                <th class="timetable__cell timetable__day" scope="col">Monday</th>
+                <th class="timetable__cell timetable__day" scope="col">Tuesday</th>
+                <th class="timetable__cell timetable__day" scope="col">Wednesday</th>
+                <th class="timetable__cell timetable__day" scope="col">Thursday</th>
+                <th class="timetable__cell timetable__day" scope="col">Friday</th>
+                <th class="timetable__cell timetable__day" scope="col">Saturday</th>
+                <th class="timetable__cell timetable__day" scope="col">Sunday</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th class="timetable__cell timetable__time" scope="row">07:00 - 08:00</th>
+                <td class="timetable__cell">
+                  <div class="timetable__class" data-category="cardio">
+                    <p class="timetable__name">Fitness class</p>
+                    <p class="timetable__trainer">Mark Thompson</p>
+                  </div>
+                </td>
+                <td class="timetable__cell">
+                  <div class="timetable__class" data-category="cardio">
+                    <p class="timetable__name">Boxing</p>
+                    <p class="timetable__trainer">Sarah Anderson</p>
+                  </div>
+                </td>
+                <td class="timetable__cell"></td>
+                <td class="timetable__cell">
+                  <div class="timetable__class" data-category="gym">
+                    <p class="timetable__name">Open gym</p>
+                    <p class="timetable__trainer">Jessica Roberts</p>
+                  </div>
+                </td>
+                <td class="timetable__cell">
+                  <div class="timetable__class" data-category="bodybuilding">
+                    <p class="timetable__name">Bodybuilding</p>
+                    <p class="timetable__trainer">Michael Johnson</p>
+                  </div>
+                </td>
+                <td class="timetable__cell"></td>
+                <td class="timetable__cell">
+                  <div class="timetable__class" data-category="gym">
+                    <p class="timetable__name">Open gym</p>
+                    <p class="timetable__trainer">Jessica Roberts</p>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <th class="timetable__cell timetable__time" scope="row">08:00 - 09:00</th>
+                <td class="timetable__cell">
+                  <div class="timetable__class" data-category="cardio">
+                    <p class="timetable__name">Boxing</p>
+                    <p class="timetable__trainer">Sarah Anderson</p>
+                  </div>
+                </td>
+                <td class="timetable__cell"></td>
+                <td class="timetable__cell">
+                  <div class="timetable__class" data-category="bodybuilding">
+                    <p class="timetable__name">Bodybuilding</p>
+                    <p class="timetable__trainer">Michael Johnson</p>
+                  </div>
+                </td>
+                <td class="timetable__cell"></td>
+                <td class="timetable__cell" rowspan="2">
+                  <div class="timetable__class" data-category="cardio">
+                    <p class="timetable__name">Fitness class</p>
+                    <p class="timetable__trainer">Mark Thompson</p>
+                  </div>
+                </td>
+                <td class="timetable__cell">
+                  <div class="timetable__class" data-category="cardio">
+                    <p class="timetable__name">Boxing</p>
+                    <p class="timetable__trainer">Sarah Anderson</p>
+                  </div>
+                </td>
+                <td class="timetable__cell"></td>
+              </tr>
+              <tr>
+                <th class="timetable__cell timetable__time" scope="row">09:00 - 10:00</th>
+                <td class="timetable__cell"></td>
+                <td class="timetable__cell"></td>
+                <td class="timetable__cell" rowspan="2">
+                  <div class="timetable__class" data-category="cardio">
+                    <p class="timetable__name">Boxing</p>
+                    <p class="timetable__trainer">Sarah Anderson</p>
+                  </div>
+                </td>
+                <td class="timetable__cell"></td>
+                <td class="timetable__cell"></td>
+                <td class="timetable__cell" rowspan="2">
+                  <div class="timetable__class" data-category="cardio">
+                    <p class="timetable__name">Boxing</p>
+                    <p class="timetable__trainer">Sarah Anderson</p>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <th class="timetable__cell timetable__time" scope="row">10:00 - 11:00</th>
+                <td class="timetable__cell">
+                  <div class="timetable__class" data-category="gym">
+                    <p class="timetable__name">Open gym</p>
+                    <p class="timetable__trainer">Jessica Roberts</p>
+                  </div>
+                </td>
+                <td class="timetable__cell"></td>
+                <td class="timetable__cell">
+                  <div class="timetable__class" data-category="bodybuilding">
+                    <p class="timetable__name">Bodybuilding</p>
+                    <p class="timetable__trainer">Michael Johnson</p>
+                  </div>
+                </td>
+                <td class="timetable__cell"></td>
+                <td class="timetable__cell">
+                  <div class="timetable__class" data-category="cardio">
+                    <p class="timetable__name">Fitness class</p>
+                    <p class="timetable__trainer">Mark Thompson</p>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <th class="timetable__cell timetable__time" scope="row">11:00 - 12:00</th>
+                <td class="timetable__cell"></td>
+                <td class="timetable__cell">
+                  <div class="timetable__class" data-category="bodybuilding">
+                    <p class="timetable__name">Bodybuilding</p>
+                    <p class="timetable__trainer">Michael Johnson</p>
+                  </div>
+                </td>
+                <td class="timetable__cell">
+                  <div class="timetable__class" data-category="cardio">
+                    <p class="timetable__name">Boxing</p>
+                    <p class="timetable__trainer">Sarah Anderson</p>
+                  </div>
+                </td>
+                <td class="timetable__cell"></td>
+                <td class="timetable__cell">
+                  <div class="timetable__class" data-category="gym">
+                    <p class="timetable__name">Open gym</p>
+                    <p class="timetable__trainer">Jessica Roberts</p>
+                  </div>
+                </td>
+                <td class="timetable__cell"></td>
+                <td class="timetable__cell">
+                  <div class="timetable__class" data-category="cardio">
+                    <p class="timetable__name">Fitness class</p>
+                    <p class="timetable__trainer">Mark Thompson</p>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <a class="view-full" href="##">
+        View full timetable
+        <svg class="view-full__link-icon">
+          <use href="./icons/sprite.svg#arrow-right"></use>
+        </svg>
+      </a>
+    </section>
+
+    <section class="review">
+      <div class="review__container">
+        <a class="review__play-button" title="Play" data-fslightbox
+          href="https://youtu.be/QDia3e12czc?si=T7_MHTZeCWPpS2Yx">
+          <img class="review__play-button-img" src="./icons/play-icon.svg" alt="Play">
+        </a>
+
+        <picture>
+          <source srcset="./img/preview.webp" type="image/webp" />
+          <img class="review__img" src="./img/preview.jpg" width="1920" height="815" loading="lazy"
+            alt="Woman is doing exercise on the floor">
+        </picture>
+      </div>
+    </section>
+
+    <section class="centers">
+      <div class="centers__container">
+        <h2 class="centers__title">Our fitness center</h2>
+        <div class="centers__list">
+          <details class="centers__item" name="centers">
+            <summary class="centers__summary">
+              <span class="centers__time">06:00 - 23:00</span>
+              <span class="centers__name">Honolulu</span>
+              <svg class="centers__icon" aria-hidden="true">
+                <use href="./icons/sprite.svg#arrow-right"></use>
+              </svg>
+            </summary>
+            <p class="centers__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
+              incididunt ut labore et dolore magna aliqua.</p>
+          </details>
+          <details class="centers__item" name="centers">
+            <summary class="centers__summary">
+              <span class="centers__time">06:00 - 23:00</span>
+              <span class="centers__name">Hilo</span>
+              <svg class="centers__icon" aria-hidden="true">
+                <use href="./icons/sprite.svg#arrow-right"></use>
+              </svg>
+            </summary>
+            <p class="centers__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
+              incididunt ut labore et dolore magna aliqua.</p>
+          </details>
+          <details class="centers__item" name="centers">
+            <summary class="centers__summary">
+              <span class="centers__time">06:00 - 23:00</span>
+              <span class="centers__name">Lahaina</span>
+              <svg class="centers__icon" aria-hidden="true">
+                <use href="./icons/sprite.svg#arrow-right"></use>
+              </svg>
+            </summary>
+            <p class="centers__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
+              incididunt ut labore et dolore magna aliqua.</p>
+          </details>
+          <details class="centers__item" name="centers">
+            <summary class="centers__summary">
+              <span class="centers__time">06:00 - 23:00</span>
+              <span class="centers__name">Kapolei</span>
+              <svg class="centers__icon" aria-hidden="true">
+                <use href="./icons/sprite.svg#arrow-right"></use>
+              </svg>
+            </summary>
+            <p class="centers__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
+              incididunt ut labore et dolore magna aliqua.</p>
+          </details>
+          <details class="centers__item" name="centers">
+            <summary class="centers__summary">
+              <span class="centers__time">06:00 - 23:00</span>
+              <span class="centers__name">Pearl City</span>
+              <svg class="centers__icon" aria-hidden="true">
+                <use href="./icons/sprite.svg#arrow-right"></use>
+              </svg>
+            </summary>
+            <p class="centers__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
+              incididunt ut labore et dolore magna aliqua.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="coach cards-section">
+      <div class="container cards-section__container">
+        <h2 class="cards-section__title coach__title">Meet the pros</h2>
+        <p class="cards-section__quote">Ac nec est ultrices varius morbi et non. Donec quam sed eget purus. Elementum
+          sed malesuada senectus.</p>
+        <div class="cards-section__list">
+          
+          <a class="cards-section__item" href="##">
+            <picture class="cards-section__img-wrapper">
+              <source srcset="./img/our-programs/gym-day.webp" type="image/webp">
+              <img class="cards-section__img" src="./img/our-programs/gym-day.jpg" alt="Woman kicks a person"
+                loading="lazy" />
+            </picture>
+            <img class="social-link" src="./icons/tw-icon.svg">
+            <p class="cards-section__description">
+              Boxing coach
+            </p>
+            <h3 class="cards-section__item-name">Sarah Anderson</h3>
+          </a>
+
+          <a class="cards-section__item" href="##">
+            <picture class="cards-section__img-wrapper">
+              <source srcset="./img/coach/mark.webp" type="image/webp">
+              <img class="cards-section__img" src="./img/coach/mark.jpg" alt="Woman kicks a person"
+                loading="lazy" />
+            </picture>
+            <img class="social-link" src="./icons/tw-icon.svg">
+            <p class="cards-section__description">
+              Fitness coach
+            </p>
+            <h3 class="cards-section__item-name">Mark Thompson</h3>
+          </a>
+
+          <a class="cards-section__item" href="##">
+            <picture class="cards-section__img-wrapper">
+              <source srcset="./img/coach/jessica.webp" type="image/webp">
+              <img class="cards-section__img" src="./img/coach/jessica.jpg" alt="Woman kicks a person"
+                loading="lazy" />
+            </picture>
+            <img class="social-link" src="./icons/tw-icon.svg">
+            <p class="cards-section__description">
+              Gym coach
+            </p>
+            <h3 class="cards-section__item-name">Jessica Roberts</h3>
+          </a>
+
+          <a class="cards-section__item" href="##">
+            <picture class="cards-section__img-wrapper">
+              <source srcset="./img/coach/michael.webp" type="image/webp">
+              <img class="cards-section__img" src="./img/coach/michael.jpg" alt="Woman kicks a person"
+                loading="lazy" />
+            </picture>
+            <img class="social-link" src="./icons/tw-icon.svg">
+            <p class="cards-section__description">
+              Bodybuilding coach
+            </p>
+            <h3 class="cards-section__item-name">Michael Johnson</h3>
+          </a>
+
+
+          
+        </div>
       </div>
     </section>
 

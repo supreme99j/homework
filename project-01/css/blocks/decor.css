@@ -1,14 +1,20 @@
 .hero__title::after,
-.cards-section__title::after {
+.our-program__title::after,
+.coach__title::after {
   content: "Within";
   position: absolute;
-  top: 53px;
   color: transparent;
   font-family: var(--font-family);
   font-weight: 600;
   line-height: 98%;
   z-index: var(--layer-negative);
   font-size: clamp(48px, calc(48px + 349 * ((100vw - 320px) / 1080)), 397px);
+}
+
+.coach__title::after {
+  top: -198px;
+  left: -1032px;
+  -webkit-text-stroke: 3px rgba(255, 255, 255, 0.5);
 }
 
 .hero__title::after {
@@ -21,7 +27,7 @@
     -webkit-text-stroke: 3px rgba(255, 255, 255, 0.5);
   }
 
-  .cards-section__title::after {
+  .our-program__title::after {
     top: -195px;
     left: 493px;
     -webkit-text-stroke: 3px rgba(255, 255, 255, 0.5);
@@ -34,14 +40,14 @@
     -webkit-text-stroke: 2px rgba(255, 255, 255, 0.5);
   }
 
-  .cards-section__title::after {
+  .our-program__title::after {
     top: -95px;
     left: 230px;
     -webkit-text-stroke: 2px rgba(255, 255, 255, 0.5);
   }
 }
 
-.cards-section__container::after,
+.our-program__container::after,
 .product__container::after {
   content: "";
   position: absolute;
@@ -58,7 +64,7 @@
     right: 455px;
   }
 
-  .cards-section__container::after {
+  .our-program__container::after {
     top: -10px;
     right: 1026px;
   }
@@ -67,9 +73,27 @@
 @media (width <= 1100px) {
 
   .product__container::after,
-  .cards-section__container::after {
+  .our-program__container::after {
     top: 300px;
     right: 30px;
     opacity: 0.2;
   }
+}
+
+.training-programs__content--decor {
+  background: url('./../../img/decor-large-icon.svg') no-repeat 182px 178px;
+}
+
+.timetable {
+  background: url("./../../img/decor-small-icon.svg") no-repeat right 47px top 30px;
+}
+
+@media (width <= 1600px) {
+  .timetable {
+    background: none;
+  }
+}
+
+.coach {
+  background: url('./../../img/decor-large-icon.svg') no-repeat 1172px 398px;
 }

@@ -1,0 +1,221 @@
+.timetable {
+  background-color: var(--bg-color);
+  padding-top: 103px;
+}
+
+.timetable__container {
+  max-width: 1268px;
+  margin: 0 auto;
+  padding-bottom: 146px;
+}
+
+@media (width <= 1400px) {
+  .timetable__container {
+    padding: 0 60px;
+    max-width: 1388px;
+  }
+}
+
+@media (width <= 768px) {
+  .timetable__container {
+    padding: 0 20px;
+  }
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.timetable__heading {
+  margin-bottom: 67px;
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 64px;
+  line-height: 1.4;
+  text-align: center;
+  text-transform: uppercase;
+  color: var(--main-color);
+}
+
+.timetable__filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px 83px;
+  margin: 0 0 62px;
+  padding: 0;
+  border: none;
+}
+
+.timetable__filter {
+  cursor: pointer;
+}
+
+.timetable__filter-text {
+  position: relative;
+  isolation: isolate;
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 30px;
+  text-transform: uppercase;
+  color: color-mix(in srgb, var(--main-color) 30%, transparent);
+  transition: color var(--transition-time);
+}
+
+.timetable__filter-text::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: -18px;
+  z-index: -1;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: var(--accent-color);
+  transform: translateY(-50%) scale(0);
+  transition: transform var(--transition-time);
+}
+
+@media (any-hover: hover) {
+  .timetable__filter:hover .timetable__filter-text {
+    color: var(--accent-color);
+  }
+}
+
+.timetable__filter .timetable__radio:checked+.timetable__filter-text {
+  color: var(--main-color);
+}
+
+.timetable__radio:checked+.timetable__filter-text::before {
+  transform: translateY(-50%) scale(1);
+}
+
+.timetable__radio:focus-visible+.timetable__filter-text {
+  outline: 2px solid var(--accent-color);
+  outline-offset: 8px;
+}
+
+.timetable__wrapper {
+  overflow-x: auto;
+}
+
+.timetable__table {
+  width: 100%;
+  min-width: 960px;
+  table-layout: fixed;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.timetable__cell {
+  height: 110px;
+  padding: 8px 4px;
+  border-top: 1px solid #787878;
+  border-left: 1px solid #787878;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.timetable__cell:first-child {
+  width: 155px;
+  border-left: none;
+}
+
+.timetable__table thead .timetable__cell {
+  height: 100px;
+  border-top: none;
+}
+
+.timetable__day,
+.timetable__time {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 20px;
+  text-transform: uppercase;
+  color: var(--paragraph-color);
+}
+
+.timetable__name {
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 21px;
+  text-transform: uppercase;
+  color: var(--main-color);
+}
+
+.timetable__trainer {
+  font-family: var(--second-family);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 169%;
+  color: var(--paragraph-color);
+}
+
+.timetable:has(#filter-bodybuilding:checked) .timetable__class:not([data-category="bodybuilding"]),
+.timetable:has(#filter-cardio:checked) .timetable__class:not([data-category="cardio"]),
+.timetable:has(#filter-gym:checked) .timetable__class:not([data-category="gym"]),
+.timetable:has(#filter-powerlifting:checked) .timetable__class:not([data-category="powerlifting"]) {
+  visibility: hidden;
+}
+
+@media (width <= 1100px) {
+  .timetable {
+    padding: 60px 0;
+  }
+
+  .timetable__filters {
+    gap: 20px 48px;
+  }
+
+  .timetable__filter-text {
+    font-size: 22px;
+  }
+
+  .timetable__cell:first-child {
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    width: 120px;
+    background-color: var(--secondary-color);
+  }
+
+  .timetable__day,
+  .timetable__time {
+    font-size: 16px;
+  }
+
+  .timetable__name {
+    font-size: 16px;
+  }
+
+  .timetable__trainer {
+    font-size: 13px;
+  }
+}
+
+@media (width <= 768px) {
+  .timetable__heading {
+    margin-bottom: 32px;
+    font-size: 42px;
+  }
+
+  .timetable__filters {
+    gap: 16px 36px;
+    margin-bottom: 32px;
+  }
+
+  .timetable__filter-text {
+    font-size: 18px;
+  }
+
+  .timetable__filter-text::before {
+    left: -12px;
+    width: 28px;
+    height: 28px;
+  }
+}

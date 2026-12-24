@@ -1,0 +1,148 @@
+.about-us {
+  background-color: var(--main-color);
+  padding: 160px 0 238px;
+}
+
+@media (width > 1700px) {
+  .about-us__container {
+    padding: 0 332px 0 348px;
+  }
+}
+
+@media (width <= 1700px) {
+  .about-us__container {
+    padding: 0 200px;
+  }
+}
+
+@media (width <= 1400px) {
+  .about-us__container {
+    padding: 0 60px;
+  }
+}
+
+@media (width <= 1100px) {
+  .about-us__container {
+    padding: 0 160px;
+  }
+}
+
+@media (width <= 768px) {
+  .about-us__container {
+    padding: 0 60px;
+  }
+}
+
+.about-us__list {
+  position: relative;
+}
+
+.about-us__title {
+  position: relative;
+  isolation: isolate;
+  display: block;
+  width: fit-content;
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 100px;
+  line-height: 1.4;
+  text-transform: uppercase;
+  color: color-mix(in srgb, var(--secondary-color) 30%, transparent);
+  cursor: pointer;
+  list-style: none;
+  transition: color var(--transition-time);
+}
+
+@media (any-hover:hover) {
+  .about-us__title:hover {
+  color: color-mix(in srgb, var(--accent-color) 70%, transparent);
+  }
+}
+
+.about-us__title::-webkit-details-marker {
+  display: none;
+}
+
+.about-us__title::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: -40px;
+  z-index: -1;
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background-color: var(--accent-color);
+  transform: translateY(-50%) scale(0);
+  transition: transform var(--transition-time);
+}
+
+.about-us__item[open] .about-us__title {
+  color: var(--secondary-color);
+}
+
+.about-us__item[open] .about-us__title::before {
+  transform: translateY(-50%) scale(1);
+}
+
+.about-us__content {
+  position: absolute;
+  top: 0;
+  right: 0;
+  max-width: 470px;
+  padding: 25px 0;
+}
+
+.about-us__block+.about-us__block {
+  margin-top: 50px;
+}
+
+.about-us__block-title {
+  margin-bottom: 10px;
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 30px;
+  text-transform: uppercase;
+  color: var(--secondary-color);
+}
+
+.about-us__text {
+  font-family: var(--second-family);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 169%;
+  color: var(--paragraph-color);
+}
+
+@media (width <= 1100px) {
+  .about-us {
+    padding: 60px 0;
+  }
+
+  .about-us__list {
+    min-height: 0;
+  }
+
+  .about-us__content {
+    position: static;
+    max-width: none;
+    padding: 16px 0 24px;
+  }
+}
+
+@media (width <= 768px) {
+  .about-us__title {
+    font-size: 42px;
+  }
+
+
+  .about-us__block-title {
+    font-size: 24px;
+  }
+
+  .about-us__title::before {
+    left: -16px;
+    width: 52px;
+    height: 52px;
+  }
+}
