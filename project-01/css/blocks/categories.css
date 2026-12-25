@@ -3,18 +3,21 @@
 }
 
 .categories__list {
+  display: -ms-grid;
   display: grid;
   gap: 2px;
 }
 
 @media (width > 576px) {
   .categories__list {
+    -ms-grid-columns: (1fr)[3];
     grid-template-columns: repeat(3, 1fr);
   }
 }
 
 @media (width <= 576px) {
   .categories__list {
+    -ms-grid-columns: 1fr;
     grid-template-columns: 1fr;
   }
 }
@@ -28,15 +31,29 @@
 .categories__img {
   display: block;
   width: 100%;
+  -webkit-transition: -webkit-transform calc(var(--transition-time) * 4),
+    -webkit-filter calc(var(--transition-time) * 3);
+  transition: -webkit-transform calc(var(--transition-time) * 4),
+    -webkit-filter calc(var(--transition-time) * 3);
   transition: transform calc(var(--transition-time) * 4),
     filter calc(var(--transition-time) * 3);
+  transition: transform calc(var(--transition-time) * 4),
+    filter calc(var(--transition-time) * 3),
+    -webkit-transform calc(var(--transition-time) * 4),
+    -webkit-filter calc(var(--transition-time) * 3);
 }
 
 .categories__title-wrapper {
   position: relative;
+  display: -webkit-box;
+  display: -ms-flexbox;
   display: flex;
-  justify-content: space-between;
-  align-items: center;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
   background-color: var(--main-color);
   isolation: isolate;
   overflow: hidden;
@@ -76,47 +93,71 @@
   content: "";
   position: absolute;
   inset: 0;
-  z-index: -1;
+  z-index: var(--layer-negative);
   background-color: var(--accent-color);
-  transform: scaleY(0);
-  transform-origin: bottom;
+  -webkit-transform: scaleY(0);
+      -ms-transform: scaleY(0);
+          transform: scaleY(0);
+  -webkit-transform-origin: bottom;
+      -ms-transform-origin: bottom;
+          transform-origin: bottom;
+  -webkit-transition: -webkit-transform calc(var(--transition-time) * 2);
+  transition: -webkit-transform calc(var(--transition-time) * 2);
   transition: transform calc(var(--transition-time) * 2);
+  transition: transform calc(var(--transition-time) * 2), -webkit-transform calc(var(--transition-time) * 2);
 }
 
 .categories__title,
 .categories__item-icon {
+  -webkit-transition: letter-spacing var(--transition-time), -webkit-transform var(--transition-time);
+  transition: letter-spacing var(--transition-time), -webkit-transform var(--transition-time);
   transition: transform var(--transition-time), letter-spacing var(--transition-time);
+  transition: transform var(--transition-time), letter-spacing var(--transition-time), -webkit-transform var(--transition-time);
 }
 
 .categories__item {
+  -webkit-transition: opacity var(--transition-time), -webkit-filter var(--transition-time);
+  transition: opacity var(--transition-time), -webkit-filter var(--transition-time);
   transition: opacity var(--transition-time), filter var(--transition-time);
+  transition: opacity var(--transition-time), filter var(--transition-time), -webkit-filter var(--transition-time);
 }
 
 @media (hover: hover) {
   .categories__img {
-    filter: grayscale(0.85) brightness(0.9);
+    -webkit-filter: grayscale(0.85) brightness(0.9);
+            filter: grayscale(0.85) brightness(0.9);
   }
 
   .categories__link:hover .categories__img {
-    transform: scale(1.12);
-    filter: none;
+    -webkit-transform: scale(1.12);
+        -ms-transform: scale(1.12);
+            transform: scale(1.12);
+    -webkit-filter: none;
+            filter: none;
   }
 
   .categories__link:hover .categories__title-wrapper::before {
-    transform: scaleY(1);
+    -webkit-transform: scaleY(1);
+        -ms-transform: scaleY(1);
+            transform: scaleY(1);
   }
 
   .categories__link:hover .categories__title {
-    transform: translateX(12px);
+    -webkit-transform: translateX(12px);
+        -ms-transform: translateX(12px);
+            transform: translateX(12px);
     letter-spacing: 0.18em;
   }
 
   .categories__link:hover .categories__item-icon {
-    transform: translate(6px, -6px) rotate(-45deg) scale(1.2);
+    -webkit-transform: translate(6px, -6px) rotate(-45deg) scale(1.2);
+        -ms-transform: translate(6px, -6px) rotate(-45deg) scale(1.2);
+            transform: translate(6px, -6px) rotate(-45deg) scale(1.2);
   }
 
   .categories__list:has(.categories__link:hover) .categories__item:not(:hover) {
     opacity: 1;
-    filter: grayscale(1);
+    -webkit-filter: grayscale(1);
+            filter: grayscale(1);
   }
 }

@@ -41,6 +41,8 @@
   position: relative;
   isolation: isolate;
   display: block;
+  width: -webkit-fit-content;
+  width: -moz-fit-content;
   width: fit-content;
   font-family: var(--font-family);
   font-weight: 600;
@@ -50,6 +52,7 @@
   color: color-mix(in srgb, var(--secondary-color) 30%, transparent);
   cursor: pointer;
   list-style: none;
+  -webkit-transition: color var(--transition-time);
   transition: color var(--transition-time);
 }
 
@@ -68,13 +71,18 @@
   position: absolute;
   top: 50%;
   left: -40px;
-  z-index: -1;
+  z-index: var(--layer-negative);
   width: 90px;
   height: 90px;
   border-radius: 50%;
   background-color: var(--accent-color);
-  transform: translateY(-50%) scale(0);
+  -webkit-transform: translateY(-50%) scale(0);
+      -ms-transform: translateY(-50%) scale(0);
+          transform: translateY(-50%) scale(0);
+  -webkit-transition: -webkit-transform var(--transition-time);
+  transition: -webkit-transform var(--transition-time);
   transition: transform var(--transition-time);
+  transition: transform var(--transition-time), -webkit-transform var(--transition-time);
 }
 
 .about-us__item[open] .about-us__title {
@@ -82,7 +90,9 @@
 }
 
 .about-us__item[open] .about-us__title::before {
-  transform: translateY(-50%) scale(1);
+  -webkit-transform: translateY(-50%) scale(1);
+      -ms-transform: translateY(-50%) scale(1);
+          transform: translateY(-50%) scale(1);
 }
 
 .about-us__content {

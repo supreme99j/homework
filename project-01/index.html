@@ -294,7 +294,7 @@
         <h2 class="cards-section__title our-program__title">Our programs</h2>
         <p class="cards-section__quote">Ac nec est ultrices varius morbi et non. Donec quam sed eget purus. Elementum
           sed malesuada senectus.</p>
-        <div class="cards-section__list">
+        <div class="cards-section__list cards-section__list-container">
           <a class="cards-section__item" href="##">
             <picture class="cards-section__img-wrapper">
               <source srcset="./img/our-programs/gym-day.webp" type="image/webp">
@@ -831,12 +831,11 @@
         <p class="cards-section__quote">Ac nec est ultrices varius morbi et non. Donec quam sed eget purus. Elementum
           sed malesuada senectus.</p>
         <div class="cards-section__list">
-          
+
           <a class="cards-section__item" href="##">
             <picture class="cards-section__img-wrapper">
-              <source srcset="./img/our-programs/gym-day.webp" type="image/webp">
-              <img class="cards-section__img" src="./img/our-programs/gym-day.jpg" alt="Woman kicks a person"
-                loading="lazy" />
+              <source srcset="./img/coach/sarah.webp" type="image/webp">
+              <img class="cards-section__img" src="./img/coach/sarah.jpg" alt="Woman kicks a person" loading="lazy" />
             </picture>
             <img class="social-link" src="./icons/tw-icon.svg">
             <p class="cards-section__description">
@@ -848,8 +847,7 @@
           <a class="cards-section__item" href="##">
             <picture class="cards-section__img-wrapper">
               <source srcset="./img/coach/mark.webp" type="image/webp">
-              <img class="cards-section__img" src="./img/coach/mark.jpg" alt="Woman kicks a person"
-                loading="lazy" />
+              <img class="cards-section__img" src="./img/coach/mark.jpg" alt="Man is training" loading="lazy" />
             </picture>
             <img class="social-link" src="./icons/tw-icon.svg">
             <p class="cards-section__description">
@@ -861,8 +859,7 @@
           <a class="cards-section__item" href="##">
             <picture class="cards-section__img-wrapper">
               <source srcset="./img/coach/jessica.webp" type="image/webp">
-              <img class="cards-section__img" src="./img/coach/jessica.jpg" alt="Woman kicks a person"
-                loading="lazy" />
+              <img class="cards-section__img" src="./img/coach/jessica.jpg" alt="Woman is training" loading="lazy" />
             </picture>
             <img class="social-link" src="./icons/tw-icon.svg">
             <p class="cards-section__description">
@@ -874,8 +871,7 @@
           <a class="cards-section__item" href="##">
             <picture class="cards-section__img-wrapper">
               <source srcset="./img/coach/michael.webp" type="image/webp">
-              <img class="cards-section__img" src="./img/coach/michael.jpg" alt="Woman kicks a person"
-                loading="lazy" />
+              <img class="cards-section__img" src="./img/coach/michael.jpg" alt="Man is training" loading="lazy" />
             </picture>
             <img class="social-link" src="./icons/tw-icon.svg">
             <p class="cards-section__description">
@@ -884,17 +880,125 @@
             <h3 class="cards-section__item-name">Michael Johnson</h3>
           </a>
 
-
-          
         </div>
       </div>
     </section>
 
+    <section class="latest-blog">
+      <div class="latest-blog__container">
+        <div class="latest-blog__header">
+          <h2 class="latest-blog__title">Latest blog</h2>
+          <button class="about__button about__button--dark">Read more</button>
+        </div>
+        <div class="latest-blog__list">
 
+          <a class="latest-blog__item" href="##">
+            <picture class="latest-blog__item-img-wrapper">
+              <source srcset="./img/blog/blog-1.webp" type="image/webp">
+              <img class="latest-blog__item-img" src="./img/blog/blog-1.jpg" alt="Woman is exercising" loading="lazy" />
+            </picture>
+            <time class="latest-blog__card-datetime" datetime="2023.02.21">21 February 2023</time>
+            <h3 class="cards-section__item-title">Achieve Your Fitness Goals: Insights from Our Center</h3>
+          </a>
+
+          <a class="latest-blog__item" href="##">
+            <picture class="latest-blog__item-img-wrapper">
+              <source srcset="./img/blog/blog-2.webp" type="image/webp">
+              <img class="latest-blog__item-img" src="./img/blog/blog-2.jpg" alt="Man is pulling a rope"
+                loading="lazy" />
+            </picture>
+            <time class="latest-blog__card-datetime" datetime="2023.02.21">21 February 2023</time>
+            <h3 class="cards-section__item-title">Achieve Your Fitness Goals: Insights from Our Center</h3>
+          </a>
+
+          <a class="latest-blog__item" href="##">
+            <picture class="latest-blog__item-img-wrapper">
+              <source srcset="./img/blog/blog-3.webp" type="image/webp">
+              <img class="latest-blog__item-img" src="./img/blog/blog-3.jpg" alt="Man near a barbell" loading="lazy" />
+            </picture>
+            <time class="latest-blog__card-datetime" datetime="2023.02.21">21 February 2023</time>
+            <h3 class="cards-section__item-title">Achieve Your Fitness Goals: Insights from Our Center</h3>
+          </a>
+
+        </div>
+      </div>
+    </section>
 
   </main>
 
-  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <a class="footer__logo" href="#" aria-label="Home">
+          <img class="footer__logo-img" src="./icons/footer-logo-icon.svg" alt="Pulse" />
+        </a>
+        <p class="footer__slogan">Power from within</p>
+      </div>
+      <div class="footer__main">
+
+        <div class="footer__contacts">
+          <p class="footer__label">Contact us</p>
+          <a class="footer__contact-link" href="mailto:hello@pulse.com">hello@pulse.com</a>
+          <a class="footer__contact-link" href="tel:+9076838196">+907 683 8196</a>
+
+          <p class="footer__label--follow">Follow us</p>
+          <ul class="footer__socials">
+            <li>
+              <a class="footer__social-link" href="##" aria-label="Facebook">
+                <svg class="footer__social-icon">
+                  <use href="./icons/social-sprite.svg#fb"></use>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a class="footer__social-link" href="##" aria-label="Twitter">
+                <svg class="footer__social-icon">
+                  <use href="./icons/social-sprite.svg#tw"></use>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a class="footer__social-link" href="##" aria-label="Instagram">
+                <svg class="footer__social-icon">
+                  <use href="./icons/social-sprite.svg#inst"></use>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer__column">
+          <p class="footer__label">Our location</p>
+          <address class="footer__item">
+            <h3 class="footer__item-title">Hawaii</h3>
+            <p class="footer__item-text">828 Timbercrest Road,<br>Healy City, AK 99743</p>
+          </address>
+          <address class="footer__item">
+            <h3 class="footer__item-title">New York</h3>
+            <p class="footer__item-text">828 Timbercrest Road,<br>Healy City, AK 99743</p>
+          </address>
+        </div>
+
+        <div class="footer__column">
+          <p class="footer__label">Opening hours</p>
+          <div class="footer__item">
+            <h3 class="footer__item-title">Monday-Friday</h3>
+            <p class="footer__item-text">Our doors are open<br>06:00 - 22:00</p>
+          </div>
+          <div class="footer__item">
+            <h3 class="footer__item-title">Weekends</h3>
+            <p class="footer__item-text">Our doors are open<br>10:00 - 21:00</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <p class="footer__copyright">Copyright <b>Dotcreativemarket</b>, All Rights Reserved</p>
+      </div>
+    </div>
+  </footer>
 
 </body>
 
